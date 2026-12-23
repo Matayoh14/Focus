@@ -27,6 +27,16 @@ In-Progress --- Look to [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) for m
 - Persistence - PostgreSQL
 - Packaging - Docker
 
+## How to Start
+
+### Backend
+
+Open the project in your IDE of choice & run BackendApplication.java as a Java Application. The backend will start on port 8081 by default.
+
+### Frontend
+
+Navigate to focus/frontend on your PowerShell and run the command 'npm run dev'. The frontend will start on port 5174 by default.
+
 ## Other Helpful Documentation
 
 - [Requirements](docs/REQUIREMENTS.md)
