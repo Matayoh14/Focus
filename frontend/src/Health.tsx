@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react'
 
+type Status = 'Loading...' | 'Online' | 'Offline'
+
 function Health() {
-    type Status = 'Loading...' | 'Online' | 'Offline'
     const [status, setStatus] = useState<Status>('Loading...');
 
     useEffect(() => {
