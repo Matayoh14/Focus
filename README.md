@@ -29,7 +29,7 @@ In-Progress --- Look to [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) for m
 
 ## Getting Started
 
-### Prequisites
+### Prerequisites
 
 - Java 25
 - Node.js 24
