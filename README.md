@@ -33,6 +33,7 @@ In-Progress --- Look to [Development Roadmap](docs/DEVELOPMENT_ROADMAP.md) for m
 
 - Java 25
 - Node.js 24
+- Docker Desktop
 
 Maven isn't required as the project includes the Maven Wrapper.
 
@@ -43,7 +44,31 @@ git clone https://github.com/Matayoh14/Focus.git
 cd Focus
 ```
 
-### 2. Start the Backend
+### 2. Start the Database
+
+Create your local settings file from the repository root:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Open `.env` and set `DB_PASSWORD` to any password you like. It's only used by your local database.
+
+| Variable      | Purpose               | Default               |
+| ------------- | --------------------- | --------------------- |
+| `DB_USERNAME` | Database user         | `focus`               |
+| `DB_PASSWORD` | Database password     | None, you must set it |
+| `DB_PORT`     | Port on your computer | `5433`                |
+
+With Docker Desktop running, start PostgreSQL:
+
+```powershell
+docker compose up -d
+```
+
+The tables are created automatically when the backend starts.
+
+### 3. Start the Backend
 
 ```powershell
 cd backend
@@ -53,7 +78,7 @@ cd backend
 The API runs at http://localhost:8081.
 On macOS or Linux, use `./mvnw` instead of `.\mvnw.cmd`.
 
-### 3. Start the Frontend
+### 4. Start the Frontend
 
 In a second terminal, from the repository root:
 
@@ -72,6 +97,8 @@ Open http://localhost:5174. The page shows **Online** when it can reach the back
 | `backend`  | `.\mvnw.cmd test` | Run backend tests    |
 | `frontend` | `npm run lint`    | Check code quality   |
 | `frontend` | `npm run build`   | Type-check and build |
+
+Note: Backend check require Docker to be running to work.
 
 ## Other Helpful Documentation
 
