@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:18
+    container_name: focus-db
+    environment:
+      POSTGRES_DB: focus
+      POSTGRES_USER: ${DB_USERNAME:-focus}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in your .env file}
+    ports:
+      - "127.0.0.1:${DB_PORT:-5433}:5432"
+    volumes:
+      - focus-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  focus-data:
