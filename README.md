@@ -1,4 +1,5 @@
 # Focus
+[![CI](https://github.com/Matayoh14/Focus/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Matayoh14/Focus/actions/workflows/ci.yml)
 
 A productivity web application to help users manage workloads. Its main features include the ability to save & re-use multi-stage routines, playing locally stored music during focus sessions and keeping a record of session history.
 
