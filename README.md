@@ -98,7 +98,7 @@ Open http://localhost:5174. The page shows **Online** when it can reach the back
 | `frontend` | `npm run lint`    | Check code quality   |
 | `frontend` | `npm run build`   | Type-check and build |
 
-Note: Backend check require Docker to be running to work.
+Note: Backend tests need Docker to be running.
 
 ## Other Helpful Documentation
 
